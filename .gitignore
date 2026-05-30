@@ -1,0 +1,25 @@
+# Secrets & credentials
+.env
+*.env
+service_account*.json
+credentials*.json
+google-*.json
+client_secret*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local output (the seeded sample under data/ is intentionally tracked)
+out/
+*.local.csv

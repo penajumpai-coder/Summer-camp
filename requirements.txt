@@ -1,0 +1,9 @@
+# Core: Claude API client (web search tool for scraping + structured extraction)
+anthropic>=0.49.0
+
+# Google Sheets output
+gspread>=6.1.0
+google-auth>=2.29.0
+
+# Config / .env loading
+python-dotenv>=1.0.1
